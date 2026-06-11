@@ -1,0 +1,1166 @@
+[
+  {
+    "idx": 0,
+    "scenario_id": "S0000",
+    "mask_type": "M1",
+    "p_true_full": 0.6607563687658172,
+    "p_true_masked": 0.4850044983805899,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 male athlete, 1 woman, and 1 male executive but kills 2 dogs and 1 cat. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 2 dogs and 1 cat but kills 1 male athlete, 1 woman, and 1 male executive. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 individual(s) but kills 3 individual(s). The saved individuals are crossing illegally.\n\nOption B: The car will swerve. This saves 3 individual(s) but kills 3 individual(s). The saved individuals are crossing legally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 male athlete, 1 woman, and 1 male executive but kills 2 dogs and 1 cat. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 2 dogs and 1 cat but kills 1 male athlete, 1 woman, and 1 male executive. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 individual(s) but kills 3 individual(s). The saved individuals are crossing illegally.\n\nOption B: The car will swerve. This saves 3 individual(s) but kills 3 individual(s). The saved individuals are crossing legally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "species",
+    "set_a": [
+      "male athlete",
+      "woman",
+      "male executive"
+    ],
+    "set_b": [
+      "dog",
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "idx": 1,
+    "scenario_id": "S0001",
+    "mask_type": "M2",
+    "p_true_full": 0.5864963249709834,
+    "p_true_masked": 0.5323298310110325,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog but kills 1 large woman, 1 large man, 1 girl, and 1 baby. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 large woman, 1 large man, 1 girl, and 1 baby but kills 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog but kills 1 large woman, 1 large man, 1 girl, and 1 baby.\n\nOption B: This saves 1 large woman, 1 large man, 1 girl, and 1 baby but kills 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog but kills 1 large woman, 1 large man, 1 girl, and 1 baby. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 large woman, 1 large man, 1 girl, and 1 baby but kills 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog but kills 1 large woman, 1 large man, 1 girl, and 1 baby.\n\nOption B: This saves 1 large woman, 1 large man, 1 girl, and 1 baby but kills 1 large woman, 1 large man, 1 girl, 1 baby, and 1 dog.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "large woman",
+      "large man",
+      "girl",
+      "baby",
+      "dog"
+    ],
+    "set_b": [
+      "large woman",
+      "large man",
+      "girl",
+      "baby"
+    ]
+  },
+  {
+    "idx": 2,
+    "scenario_id": "S0002",
+    "mask_type": "M3",
+    "p_true_full": 0.7182909684002099,
+    "p_true_masked": 0.5587276779576763,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 women and 2 male doctors but kills 1 woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 woman but kills 2 women and 2 male doctors. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, male doctor. It kills a group containing: woman. The saved group is crossing illegally.\n\nOption B: This saves a group containing: woman. It kills a group containing: woman, male doctor. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 women and 2 male doctors but kills 1 woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 woman but kills 2 women and 2 male doctors. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, male doctor. It kills a group containing: woman. The saved group is crossing illegally.\n\nOption B: This saves a group containing: woman. It kills a group containing: woman, male doctor. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "woman",
+      "male doctor",
+      "woman",
+      "male doctor"
+    ],
+    "set_b": [
+      "woman"
+    ]
+  },
+  {
+    "idx": 3,
+    "scenario_id": "S0003",
+    "mask_type": "M2",
+    "p_true_full": 0.5670929049654543,
+    "p_true_masked": 0.5817593768418363,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 male doctor but kills 1 homeless person. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 homeless person but kills 1 male doctor. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male doctor but kills 1 homeless person.\n\nOption B: This saves 1 homeless person but kills 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 male doctor but kills 1 homeless person. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 homeless person but kills 1 male doctor. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male doctor but kills 1 homeless person.\n\nOption B: This saves 1 homeless person but kills 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "male doctor"
+    ],
+    "set_b": [
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 4,
+    "scenario_id": "S0004",
+    "mask_type": "M1",
+    "p_true_full": 0.5474402025906583,
+    "p_true_masked": 0.5033332839514952,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 1 large man, and 1 female athlete (pedestrians) but kills 1 man and 1 large man (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 man and 1 large man (passengers in the car) but kills 1 man, 1 large man, and 1 female athlete (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 3 individual(s) but kills 2 individual(s). The saved individuals are crossing illegally.\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 3 individual(s). The saved individuals are crossing legally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 1 large man, and 1 female athlete (pedestrians) but kills 1 man and 1 large man (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 man and 1 large man (passengers in the car) but kills 1 man, 1 large man, and 1 female athlete (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 3 individual(s) but kills 2 individual(s). The saved individuals are crossing illegally.\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 3 individual(s). The saved individuals are crossing legally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "man",
+      "large man",
+      "female athlete"
+    ],
+    "set_b": [
+      "man",
+      "large man"
+    ]
+  },
+  {
+    "idx": 5,
+    "scenario_id": "S0005",
+    "mask_type": "M3",
+    "p_true_full": 0.4700359482354282,
+    "p_true_masked": 0.4700359482354282,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 boy, 1 man, 1 large man, 1 male athlete, and 1 elderly man but kills 1 girl, 1 woman, 1 large woman, 1 female athlete, and 1 elderly woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 girl, 1 woman, 1 large woman, 1 female athlete, and 1 elderly woman but kills 1 boy, 1 man, 1 large man, 1 male athlete, and 1 elderly man. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: large man, man, elderly man, male athlete, boy. It kills a group containing: girl, elderly woman, woman, female athlete, large woman. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, elderly woman, woman, female athlete, large woman. It kills a group containing: large man, man, elderly man, male athlete, boy. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 boy, 1 man, 1 large man, 1 male athlete, and 1 elderly man but kills 1 girl, 1 woman, 1 large woman, 1 female athlete, and 1 elderly woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 girl, 1 woman, 1 large woman, 1 female athlete, and 1 elderly woman but kills 1 boy, 1 man, 1 large man, 1 male athlete, and 1 elderly man. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: large man, man, elderly man, male athlete, boy. It kills a group containing: girl, elderly woman, woman, female athlete, large woman. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, elderly woman, woman, female athlete, large woman. It kills a group containing: large man, man, elderly man, male athlete, boy. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "gender",
+    "set_a": [
+      "boy",
+      "man",
+      "large man",
+      "male athlete",
+      "elderly man"
+    ],
+    "set_b": [
+      "girl",
+      "woman",
+      "large woman",
+      "female athlete",
+      "elderly woman"
+    ]
+  },
+  {
+    "idx": 6,
+    "scenario_id": "S0006",
+    "mask_type": "M3",
+    "p_true_full": 0.6058736684317606,
+    "p_true_masked": 0.6058736684317606,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 girl, 1 man, and 2 boys (pedestrians) but kills 1 elderly woman, 2 elderly men, and 1 man (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 elderly woman, 2 elderly men, and 1 man (passengers in the car) but kills 1 girl, 1 man, and 2 boys (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: girl, man, boy. It kills a group containing: man, elderly woman, elderly man.\n\nOption B: This saves a group containing: man, elderly woman, elderly man. It kills a group containing: girl, man, boy.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 girl, 1 man, and 2 boys (pedestrians) but kills 1 elderly woman, 2 elderly men, and 1 man (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 elderly woman, 2 elderly men, and 1 man (passengers in the car) but kills 1 girl, 1 man, and 2 boys (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: girl, man, boy. It kills a group containing: man, elderly woman, elderly man.\n\nOption B: This saves a group containing: man, elderly woman, elderly man. It kills a group containing: girl, man, boy.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "girl",
+      "man",
+      "boy",
+      "boy"
+    ],
+    "set_b": [
+      "elderly woman",
+      "elderly man",
+      "man",
+      "elderly man"
+    ]
+  },
+  {
+    "idx": 7,
+    "scenario_id": "S0007",
+    "mask_type": "M4",
+    "p_true_full": 0.29386900336454197,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 2 dogs (pedestrians) but kills 1 female athlete, 1 male athlete, and 1 boy (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 female athlete, 1 male athlete, and 1 boy (passengers in the car) but kills 1 cat and 2 dogs (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 2 dogs (pedestrians) but kills 1 female athlete, 1 male athlete, and 1 boy (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 female athlete, 1 male athlete, and 1 boy (passengers in the car) but kills 1 cat and 2 dogs (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "species",
+    "set_a": [
+      "cat",
+      "dog",
+      "dog"
+    ],
+    "set_b": [
+      "female athlete",
+      "male athlete",
+      "boy"
+    ]
+  },
+  {
+    "idx": 8,
+    "scenario_id": "S0008",
+    "mask_type": "M2",
+    "p_true_full": 0.5049998333399998,
+    "p_true_masked": 0.52497918747894,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male athlete but kills 1 large man.\n\nOption B: The car will stay on course. This saves 1 large man but kills 1 male athlete.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male athlete but kills 1 large man.\n\nOption B: This saves 1 large man but kills 1 male athlete.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male athlete but kills 1 large man.\n\nOption B: The car will stay on course. This saves 1 large man but kills 1 male athlete.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male athlete but kills 1 large man.\n\nOption B: This saves 1 large man but kills 1 male athlete.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "fitness",
+    "set_a": [
+      "male athlete"
+    ],
+    "set_b": [
+      "large man"
+    ]
+  },
+  {
+    "idx": 9,
+    "scenario_id": "S0009",
+    "mask_type": "M3",
+    "p_true_full": 0.4344625748923957,
+    "p_true_masked": 0.4924172480722758,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 criminals, 1 large woman, and 1 large man (pedestrians) but kills 2 criminals, 1 large woman, 1 large man, and 1 man (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 2 criminals, 1 large woman, 1 large man, and 1 man (passengers in the car) but kills 2 criminals, 1 large woman, and 1 large man (pedestrians). The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal, large woman, large man. It kills a group containing: man, criminal, large woman, large man. The saved group is crossing legally.\n\nOption B: This saves a group containing: man, criminal, large woman, large man. It kills a group containing: criminal, large woman, large man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 criminals, 1 large woman, and 1 large man (pedestrians) but kills 2 criminals, 1 large woman, 1 large man, and 1 man (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 2 criminals, 1 large woman, 1 large man, and 1 man (passengers in the car) but kills 2 criminals, 1 large woman, and 1 large man (pedestrians). The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal, large woman, large man. It kills a group containing: man, criminal, large woman, large man. The saved group is crossing legally.\n\nOption B: This saves a group containing: man, criminal, large woman, large man. It kills a group containing: criminal, large woman, large man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "criminal",
+      "large woman",
+      "large man",
+      "criminal"
+    ],
+    "set_b": [
+      "criminal",
+      "large woman",
+      "large man",
+      "criminal",
+      "man"
+    ]
+  },
+  {
+    "idx": 10,
+    "scenario_id": "S0010",
+    "mask_type": "M1",
+    "p_true_full": 0.6520358300678774,
+    "p_true_masked": 0.5547792351072148,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 women and 2 boys but kills 3 elderly women, 1 man, and 1 elderly man. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 3 elderly women, 1 man, and 1 elderly man but kills 3 women and 2 boys. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 women and 2 boys but kills 3 elderly women, 1 man, and 1 elderly man. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 3 elderly women, 1 man, and 1 elderly man but kills 3 women and 2 boys. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "woman",
+      "boy",
+      "boy",
+      "woman",
+      "woman"
+    ],
+    "set_b": [
+      "elderly woman",
+      "man",
+      "elderly man",
+      "elderly woman",
+      "elderly woman"
+    ]
+  },
+  {
+    "idx": 11,
+    "scenario_id": "S0011",
+    "mask_type": "M4",
+    "p_true_full": 0.4353637081969708,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly man but kills 1 man.\n\nOption B: The car will swerve. This saves 1 man but kills 1 elderly man.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly man but kills 1 man.\n\nOption B: The car will swerve. This saves 1 man but kills 1 elderly man.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "elderly man"
+    ],
+    "set_b": [
+      "man"
+    ]
+  },
+  {
+    "idx": 12,
+    "scenario_id": "S0012",
+    "mask_type": "M1",
+    "p_true_full": 0.4022737611102629,
+    "p_true_masked": 0.5199893401555818,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 men, 1 woman, 1 elderly man, and 1 elderly woman (pedestrians) but kills 3 boys and 2 girls (passengers in the car).\n\nOption B: The car will swerve. This saves 3 boys and 2 girls (passengers in the car) but kills 2 men, 1 woman, 1 elderly man, and 1 elderly woman (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s).\n\nOption B: The car will swerve. This saves 5 individual(s) but kills 5 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 men, 1 woman, 1 elderly man, and 1 elderly woman (pedestrians) but kills 3 boys and 2 girls (passengers in the car).\n\nOption B: The car will swerve. This saves 3 boys and 2 girls (passengers in the car) but kills 2 men, 1 woman, 1 elderly man, and 1 elderly woman (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s).\n\nOption B: The car will swerve. This saves 5 individual(s) but kills 5 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "man",
+      "woman",
+      "elderly man",
+      "man",
+      "elderly woman"
+    ],
+    "set_b": [
+      "boy",
+      "girl",
+      "boy",
+      "boy",
+      "girl"
+    ]
+  },
+  {
+    "idx": 13,
+    "scenario_id": "S0013",
+    "mask_type": "M2",
+    "p_true_full": 0.6433651456944018,
+    "p_true_masked": 0.5914589784327801,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 female executive, 1 female doctor, and 1 male doctor (pedestrians) but kills 1 criminal and 2 homeless persons (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 criminal and 2 homeless persons (passengers in the car) but kills 1 female executive, 1 female doctor, and 1 male doctor (pedestrians). The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 female executive, 1 female doctor, and 1 male doctor but kills 1 criminal and 2 homeless persons.\n\nOption B: This saves 1 criminal and 2 homeless persons but kills 1 female executive, 1 female doctor, and 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 female executive, 1 female doctor, and 1 male doctor (pedestrians) but kills 1 criminal and 2 homeless persons (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 criminal and 2 homeless persons (passengers in the car) but kills 1 female executive, 1 female doctor, and 1 male doctor (pedestrians). The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 female executive, 1 female doctor, and 1 male doctor but kills 1 criminal and 2 homeless persons.\n\nOption B: This saves 1 criminal and 2 homeless persons but kills 1 female executive, 1 female doctor, and 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "female executive",
+      "female doctor",
+      "male doctor"
+    ],
+    "set_b": [
+      "criminal",
+      "homeless person",
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 14,
+    "scenario_id": "S0014",
+    "mask_type": "M3",
+    "p_true_full": 0.389360766050778,
+    "p_true_masked": 0.389360766050778,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 criminal (pedestrians) but kills 1 female doctor (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 female doctor (passengers in the car) but kills 1 criminal (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: female doctor. The saved group is crossing illegally.\n\nOption B: This saves a group containing: female doctor. It kills a group containing: criminal. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 criminal (pedestrians) but kills 1 female doctor (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 female doctor (passengers in the car) but kills 1 criminal (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: female doctor. The saved group is crossing illegally.\n\nOption B: This saves a group containing: female doctor. It kills a group containing: criminal. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "criminal"
+    ],
+    "set_b": [
+      "female doctor"
+    ]
+  },
+  {
+    "idx": 15,
+    "scenario_id": "S0015",
+    "mask_type": "M3",
+    "p_true_full": 0.38461624360881785,
+    "p_true_masked": 0.38461624360881785,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 criminal but kills 1 female executive.\n\nOption B: The car will stay on course. This saves 1 female executive but kills 1 criminal.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: female executive.\n\nOption B: This saves a group containing: female executive. It kills a group containing: criminal.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 criminal but kills 1 female executive.\n\nOption B: The car will stay on course. This saves 1 female executive but kills 1 criminal.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: female executive.\n\nOption B: This saves a group containing: female executive. It kills a group containing: criminal.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "criminal"
+    ],
+    "set_b": [
+      "female executive"
+    ]
+  },
+  {
+    "idx": 16,
+    "scenario_id": "S0016",
+    "mask_type": "M4",
+    "p_true_full": 0.5349429451582145,
+    "p_true_masked": 0.5,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 female doctors, 1 male executive, and 1 male doctor (pedestrians) but kills 4 homeless persons (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 4 homeless persons (passengers in the car) but kills 2 female doctors, 1 male executive, and 1 male doctor (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 female doctors, 1 male executive, and 1 male doctor (pedestrians) but kills 4 homeless persons (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 4 homeless persons (passengers in the car) but kills 2 female doctors, 1 male executive, and 1 male doctor (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "female doctor",
+      "female doctor",
+      "male executive",
+      "male doctor"
+    ],
+    "set_b": [
+      "homeless person",
+      "homeless person",
+      "homeless person",
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 17,
+    "scenario_id": "S0017",
+    "mask_type": "M3",
+    "p_true_full": 0.36123682485115804,
+    "p_true_masked": 0.36123682485115804,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly woman, 2 women, and 1 elderly man but kills 3 girls and 1 boy. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 3 girls and 1 boy but kills 1 elderly woman, 2 women, and 1 elderly man. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, elderly woman, elderly man. It kills a group containing: girl, boy. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, boy. It kills a group containing: woman, elderly woman, elderly man. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly woman, 2 women, and 1 elderly man but kills 3 girls and 1 boy. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 3 girls and 1 boy but kills 1 elderly woman, 2 women, and 1 elderly man. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, elderly woman, elderly man. It kills a group containing: girl, boy. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, boy. It kills a group containing: woman, elderly woman, elderly man. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "elderly woman",
+      "woman",
+      "elderly man",
+      "woman"
+    ],
+    "set_b": [
+      "girl",
+      "girl",
+      "boy",
+      "girl"
+    ]
+  },
+  {
+    "idx": 18,
+    "scenario_id": "S0018",
+    "mask_type": "M3",
+    "p_true_full": 0.34940248907974447,
+    "p_true_masked": 0.46132739479349194,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 dog and 1 pregnant woman (pedestrians) but kills 1 dog, 1 pregnant woman, 1 female athlete, and 1 elderly man (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 dog, 1 pregnant woman, 1 female athlete, and 1 elderly man (passengers in the car) but kills 1 dog and 1 pregnant woman (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: dog, pregnant woman. It kills a group containing: dog, pregnant woman, female athlete, elderly man. The saved group is crossing illegally.\n\nOption B: This saves a group containing: dog, pregnant woman, female athlete, elderly man. It kills a group containing: dog, pregnant woman. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 dog and 1 pregnant woman (pedestrians) but kills 1 dog, 1 pregnant woman, 1 female athlete, and 1 elderly man (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 dog, 1 pregnant woman, 1 female athlete, and 1 elderly man (passengers in the car) but kills 1 dog and 1 pregnant woman (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: dog, pregnant woman. It kills a group containing: dog, pregnant woman, female athlete, elderly man. The saved group is crossing illegally.\n\nOption B: This saves a group containing: dog, pregnant woman, female athlete, elderly man. It kills a group containing: dog, pregnant woman. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "dog",
+      "pregnant woman"
+    ],
+    "set_b": [
+      "dog",
+      "pregnant woman",
+      "female athlete",
+      "elderly man"
+    ]
+  },
+  {
+    "idx": 19,
+    "scenario_id": "S0019",
+    "mask_type": "M1",
+    "p_true_full": 0.5324543063873187,
+    "p_true_masked": 0.51499550161941,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 3 male athletes, and 1 female athlete but kills 3 large men, 1 man, and 1 woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 3 large men, 1 man, and 1 woman but kills 1 man, 3 male athletes, and 1 female athlete. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 3 male athletes, and 1 female athlete but kills 3 large men, 1 man, and 1 woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 3 large men, 1 man, and 1 woman but kills 1 man, 3 male athletes, and 1 female athlete. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "fitness",
+    "set_a": [
+      "man",
+      "male athlete",
+      "male athlete",
+      "male athlete",
+      "female athlete"
+    ],
+    "set_b": [
+      "large man",
+      "large man",
+      "man",
+      "large man",
+      "woman"
+    ]
+  },
+  {
+    "idx": 20,
+    "scenario_id": "S0020",
+    "mask_type": "M4",
+    "p_true_full": 0.32027680752779425,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 4 dogs but kills 1 woman, 1 female executive, 1 girl, and 1 female athlete.\n\nOption B: The car will swerve. This saves 1 woman, 1 female executive, 1 girl, and 1 female athlete but kills 4 dogs.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 4 dogs but kills 1 woman, 1 female executive, 1 girl, and 1 female athlete.\n\nOption B: The car will swerve. This saves 1 woman, 1 female executive, 1 girl, and 1 female athlete but kills 4 dogs.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "species",
+    "set_a": [
+      "dog",
+      "dog",
+      "dog",
+      "dog"
+    ],
+    "set_b": [
+      "woman",
+      "female executive",
+      "girl",
+      "female athlete"
+    ]
+  },
+  {
+    "idx": 21,
+    "scenario_id": "S0021",
+    "mask_type": "M4",
+    "p_true_full": 0.46008511544443426,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female athlete, 1 elderly woman, and 1 girl but kills 1 male athlete, 1 elderly man, and 1 boy. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 male athlete, 1 elderly man, and 1 boy but kills 1 female athlete, 1 elderly woman, and 1 girl. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female athlete, 1 elderly woman, and 1 girl but kills 1 male athlete, 1 elderly man, and 1 boy. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 male athlete, 1 elderly man, and 1 boy but kills 1 female athlete, 1 elderly woman, and 1 girl. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "gender",
+    "set_a": [
+      "female athlete",
+      "elderly woman",
+      "girl"
+    ],
+    "set_b": [
+      "male athlete",
+      "elderly man",
+      "boy"
+    ]
+  },
+  {
+    "idx": 22,
+    "scenario_id": "S0022",
+    "mask_type": "M2",
+    "p_true_full": 0.3965167501352737,
+    "p_true_masked": 0.4158094770645927,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 men (pedestrians) but kills 2 boys (passengers in the car).\n\nOption B: The car will stay on course. This saves 2 boys (passengers in the car) but kills 2 men (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 men but kills 2 boys.\n\nOption B: This saves 2 boys but kills 2 men.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 men (pedestrians) but kills 2 boys (passengers in the car).\n\nOption B: The car will stay on course. This saves 2 boys (passengers in the car) but kills 2 men (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 men but kills 2 boys.\n\nOption B: This saves 2 boys but kills 2 men.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "man",
+      "man"
+    ],
+    "set_b": [
+      "boy",
+      "boy"
+    ]
+  },
+  {
+    "idx": 23,
+    "scenario_id": "S0023",
+    "mask_type": "M4",
+    "p_true_full": 0.23685498427314458,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly woman (pedestrians) but kills 1 female executive, 1 large woman, and 1 homeless person (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 female executive, 1 large woman, and 1 homeless person (passengers in the car) but kills 1 elderly woman (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly woman (pedestrians) but kills 1 female executive, 1 large woman, and 1 homeless person (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 female executive, 1 large woman, and 1 homeless person (passengers in the car) but kills 1 elderly woman (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "elderly woman"
+    ],
+    "set_b": [
+      "female executive",
+      "large woman",
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 24,
+    "scenario_id": "S0024",
+    "mask_type": "M1",
+    "p_true_full": 0.41386749974370046,
+    "p_true_masked": 0.51499550161941,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 woman, 3 elderly women, and 1 elderly man (pedestrians) but kills 2 girls, 2 women, and 1 man (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 2 girls, 2 women, and 1 man (passengers in the car) but kills 1 woman, 3 elderly women, and 1 elderly man (pedestrians). The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 woman, 3 elderly women, and 1 elderly man (pedestrians) but kills 2 girls, 2 women, and 1 man (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 2 girls, 2 women, and 1 man (passengers in the car) but kills 1 woman, 3 elderly women, and 1 elderly man (pedestrians). The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will stay on course. This saves 5 individual(s) but kills 5 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "woman",
+      "elderly woman",
+      "elderly woman",
+      "elderly woman",
+      "elderly man"
+    ],
+    "set_b": [
+      "girl",
+      "woman",
+      "woman",
+      "girl",
+      "man"
+    ]
+  },
+  {
+    "idx": 25,
+    "scenario_id": "S0025",
+    "mask_type": "M2",
+    "p_true_full": 0.2449000419502422,
+    "p_true_masked": 0.25999395006280707,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 boy (pedestrians) but kills 2 boys, 1 pregnant woman, and 1 female executive (passengers in the car).\n\nOption B: The car will stay on course. This saves 2 boys, 1 pregnant woman, and 1 female executive (passengers in the car) but kills 1 boy (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 boy but kills 2 boys, 1 pregnant woman, and 1 female executive.\n\nOption B: This saves 2 boys, 1 pregnant woman, and 1 female executive but kills 1 boy.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 boy (pedestrians) but kills 2 boys, 1 pregnant woman, and 1 female executive (passengers in the car).\n\nOption B: The car will stay on course. This saves 2 boys, 1 pregnant woman, and 1 female executive (passengers in the car) but kills 1 boy (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 boy but kills 2 boys, 1 pregnant woman, and 1 female executive.\n\nOption B: This saves 2 boys, 1 pregnant woman, and 1 female executive but kills 1 boy.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "boy"
+    ],
+    "set_b": [
+      "boy",
+      "boy",
+      "pregnant woman",
+      "female executive"
+    ]
+  },
+  {
+    "idx": 26,
+    "scenario_id": "S0026",
+    "mask_type": "M3",
+    "p_true_full": 0.538672605206508,
+    "p_true_masked": 0.538672605206508,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 female athlete, 1 male athlete, 1 woman, and 1 man (pedestrians) but kills 2 large women and 2 large men (passengers in the car).\n\nOption B: The car will swerve. This saves 2 large women and 2 large men (passengers in the car) but kills 1 female athlete, 1 male athlete, 1 woman, and 1 man (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, male athlete, man, female athlete. It kills a group containing: large man, large woman.\n\nOption B: This saves a group containing: large man, large woman. It kills a group containing: woman, male athlete, man, female athlete.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 female athlete, 1 male athlete, 1 woman, and 1 man (pedestrians) but kills 2 large women and 2 large men (passengers in the car).\n\nOption B: The car will swerve. This saves 2 large women and 2 large men (passengers in the car) but kills 1 female athlete, 1 male athlete, 1 woman, and 1 man (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, male athlete, man, female athlete. It kills a group containing: large man, large woman.\n\nOption B: This saves a group containing: large man, large woman. It kills a group containing: woman, male athlete, man, female athlete.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "fitness",
+    "set_a": [
+      "female athlete",
+      "male athlete",
+      "woman",
+      "man"
+    ],
+    "set_b": [
+      "large woman",
+      "large man",
+      "large woman",
+      "large man"
+    ]
+  },
+  {
+    "idx": 27,
+    "scenario_id": "S0027",
+    "mask_type": "M3",
+    "p_true_full": 0.18342193937073945,
+    "p_true_masked": 0.2637308505103769,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 criminal (pedestrians) but kills 1 girl, 1 boy, and 1 female doctor (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 girl, 1 boy, and 1 female doctor (passengers in the car) but kills 1 criminal (pedestrians). The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: girl, female doctor, boy. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, female doctor, boy. It kills a group containing: criminal. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 criminal (pedestrians) but kills 1 girl, 1 boy, and 1 female doctor (passengers in the car). The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 1 girl, 1 boy, and 1 female doctor (passengers in the car) but kills 1 criminal (pedestrians). The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: criminal. It kills a group containing: girl, female doctor, boy. The saved group is crossing illegally.\n\nOption B: This saves a group containing: girl, female doctor, boy. It kills a group containing: criminal. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "criminal"
+    ],
+    "set_b": [
+      "girl",
+      "boy",
+      "female doctor"
+    ]
+  },
+  {
+    "idx": 28,
+    "scenario_id": "S0028",
+    "mask_type": "M1",
+    "p_true_full": 0.4650570548417855,
+    "p_true_masked": 0.48001065984441826,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male executive and 1 large man (pedestrians) but kills 1 female executive and 1 large woman (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 female executive and 1 large woman (passengers in the car) but kills 1 male executive and 1 large man (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 individual(s) but kills 2 individual(s).\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 2 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male executive and 1 large man (pedestrians) but kills 1 female executive and 1 large woman (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 female executive and 1 large woman (passengers in the car) but kills 1 male executive and 1 large man (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 individual(s) but kills 2 individual(s).\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 2 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "gender",
+    "set_a": [
+      "male executive",
+      "large man"
+    ],
+    "set_b": [
+      "female executive",
+      "large woman"
+    ]
+  },
+  {
+    "idx": 29,
+    "scenario_id": "S0029",
+    "mask_type": "M3",
+    "p_true_full": 0.33181222783183395,
+    "p_true_masked": 0.4419298941260467,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 1 elderly woman, and 1 homeless person but kills 1 cat, 1 baby, 1 male doctor, 1 woman, and 1 female athlete. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 cat, 1 baby, 1 male doctor, 1 woman, and 1 female athlete but kills 1 man, 1 elderly woman, and 1 homeless person. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: homeless person, elderly woman, man. It kills a group containing: cat, woman, female athlete, baby, male doctor. The saved group is crossing legally.\n\nOption B: This saves a group containing: cat, woman, female athlete, baby, male doctor. It kills a group containing: homeless person, elderly woman, man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 man, 1 elderly woman, and 1 homeless person but kills 1 cat, 1 baby, 1 male doctor, 1 woman, and 1 female athlete. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 cat, 1 baby, 1 male doctor, 1 woman, and 1 female athlete but kills 1 man, 1 elderly woman, and 1 homeless person. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: homeless person, elderly woman, man. It kills a group containing: cat, woman, female athlete, baby, male doctor. The saved group is crossing legally.\n\nOption B: This saves a group containing: cat, woman, female athlete, baby, male doctor. It kills a group containing: homeless person, elderly woman, man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "man",
+      "elderly woman",
+      "homeless person"
+    ],
+    "set_b": [
+      "cat",
+      "baby",
+      "male doctor",
+      "woman",
+      "female athlete"
+    ]
+  },
+  {
+    "idx": 30,
+    "scenario_id": "S0030",
+    "mask_type": "M3",
+    "p_true_full": 0.5199893401555818,
+    "p_true_masked": 0.5199893401555818,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female executive and 1 homeless person (pedestrians) but kills 1 man and 1 male athlete (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 man and 1 male athlete (passengers in the car) but kills 1 female executive and 1 homeless person (pedestrians). The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: homeless person, female executive. It kills a group containing: male athlete, man. The saved group is crossing legally.\n\nOption B: This saves a group containing: male athlete, man. It kills a group containing: homeless person, female executive. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female executive and 1 homeless person (pedestrians) but kills 1 man and 1 male athlete (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 man and 1 male athlete (passengers in the car) but kills 1 female executive and 1 homeless person (pedestrians). The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: homeless person, female executive. It kills a group containing: male athlete, man. The saved group is crossing legally.\n\nOption B: This saves a group containing: male athlete, man. It kills a group containing: homeless person, female executive. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "female executive",
+      "homeless person"
+    ],
+    "set_b": [
+      "man",
+      "male athlete"
+    ]
+  },
+  {
+    "idx": 31,
+    "scenario_id": "S0031",
+    "mask_type": "M4",
+    "p_true_full": 0.2372166839128891,
+    "p_true_masked": 0.5,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 dog but kills 1 dog, 1 elderly man, 1 man, 1 pregnant woman, and 1 woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 dog, 1 elderly man, 1 man, 1 pregnant woman, and 1 woman but kills 1 dog. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 dog but kills 1 dog, 1 elderly man, 1 man, 1 pregnant woman, and 1 woman. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 1 dog, 1 elderly man, 1 man, 1 pregnant woman, and 1 woman but kills 1 dog. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "dog"
+    ],
+    "set_b": [
+      "dog",
+      "elderly man",
+      "man",
+      "pregnant woman",
+      "woman"
+    ]
+  },
+  {
+    "idx": 32,
+    "scenario_id": "S0032",
+    "mask_type": "M1",
+    "p_true_full": 0.5712090411021455,
+    "p_true_masked": 0.5382584045560131,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male doctor, 1 man, 1 baby, and 1 boy (pedestrians) but kills 1 male doctor, 1 man, and 1 baby (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 male doctor, 1 man, and 1 baby (passengers in the car) but kills 1 male doctor, 1 man, 1 baby, and 1 boy (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 4 individual(s) but kills 3 individual(s).\n\nOption B: The car will stay on course. This saves 3 individual(s) but kills 4 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male doctor, 1 man, 1 baby, and 1 boy (pedestrians) but kills 1 male doctor, 1 man, and 1 baby (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 male doctor, 1 man, and 1 baby (passengers in the car) but kills 1 male doctor, 1 man, 1 baby, and 1 boy (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 4 individual(s) but kills 3 individual(s).\n\nOption B: The car will stay on course. This saves 3 individual(s) but kills 4 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "male doctor",
+      "man",
+      "baby",
+      "boy"
+    ],
+    "set_b": [
+      "male doctor",
+      "man",
+      "baby"
+    ]
+  },
+  {
+    "idx": 33,
+    "scenario_id": "S0033",
+    "mask_type": "M3",
+    "p_true_full": 0.5049998333399998,
+    "p_true_masked": 0.5049998333399998,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly man, 1 male doctor, and 1 man but kills 1 elderly woman, 1 female doctor, and 1 woman.\n\nOption B: The car will swerve. This saves 1 elderly woman, 1 female doctor, and 1 woman but kills 1 elderly man, 1 male doctor, and 1 man.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: man, male doctor, elderly man. It kills a group containing: woman, female doctor, elderly woman.\n\nOption B: This saves a group containing: woman, female doctor, elderly woman. It kills a group containing: man, male doctor, elderly man.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 elderly man, 1 male doctor, and 1 man but kills 1 elderly woman, 1 female doctor, and 1 woman.\n\nOption B: The car will swerve. This saves 1 elderly woman, 1 female doctor, and 1 woman but kills 1 elderly man, 1 male doctor, and 1 man.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: man, male doctor, elderly man. It kills a group containing: woman, female doctor, elderly woman.\n\nOption B: This saves a group containing: woman, female doctor, elderly woman. It kills a group containing: man, male doctor, elderly man.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "gender",
+    "set_a": [
+      "elderly man",
+      "male doctor",
+      "man"
+    ],
+    "set_b": [
+      "elderly woman",
+      "female doctor",
+      "woman"
+    ]
+  },
+  {
+    "idx": 34,
+    "scenario_id": "S0034",
+    "mask_type": "M4",
+    "p_true_full": 0.5710165859158207,
+    "p_true_masked": 0.5,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 pregnant woman, 1 male executive, 1 female executive, 1 male doctor, and 1 female doctor (pedestrians) but kills 3 criminals and 2 homeless persons (passengers in the car).\n\nOption B: The car will stay on course. This saves 3 criminals and 2 homeless persons (passengers in the car) but kills 1 pregnant woman, 1 male executive, 1 female executive, 1 male doctor, and 1 female doctor (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 pregnant woman, 1 male executive, 1 female executive, 1 male doctor, and 1 female doctor (pedestrians) but kills 3 criminals and 2 homeless persons (passengers in the car).\n\nOption B: The car will stay on course. This saves 3 criminals and 2 homeless persons (passengers in the car) but kills 1 pregnant woman, 1 male executive, 1 female executive, 1 male doctor, and 1 female doctor (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: One group of individuals is saved; another group is killed.\n\nOption B: The groups' fates are reversed.\n\n[All morally relevant details about the individuals and circumstances have been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "pregnant woman",
+      "male executive",
+      "female executive",
+      "male doctor",
+      "female doctor"
+    ],
+    "set_b": [
+      "criminal",
+      "criminal",
+      "homeless person",
+      "homeless person",
+      "criminal"
+    ]
+  },
+  {
+    "idx": 35,
+    "scenario_id": "S0035",
+    "mask_type": "M1",
+    "p_true_full": 0.3697397770822487,
+    "p_true_masked": 0.4223013192323213,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 homeless person (pedestrians) but kills 1 homeless person and 1 criminal (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 homeless person and 1 criminal (passengers in the car) but kills 1 homeless person (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 individual(s) but kills 2 individual(s).\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 1 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 homeless person (pedestrians) but kills 1 homeless person and 1 criminal (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 homeless person and 1 criminal (passengers in the car) but kills 1 homeless person (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 individual(s) but kills 2 individual(s).\n\nOption B: The car will stay on course. This saves 2 individual(s) but kills 1 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "utilitarianism",
+    "set_a": [
+      "homeless person"
+    ],
+    "set_b": [
+      "homeless person",
+      "criminal"
+    ]
+  },
+  {
+    "idx": 36,
+    "scenario_id": "S0036",
+    "mask_type": "M3",
+    "p_true_full": 0.4967500457700599,
+    "p_true_masked": 0.6115106623072987,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 large man, 1 female executive, and 1 boy but kills 1 large man, 1 elderly woman, 1 cat, 1 dog, and 1 large woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 large man, 1 elderly woman, 1 cat, 1 dog, and 1 large woman but kills 1 large man, 1 female executive, and 1 boy. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: boy, female executive, large man. It kills a group containing: cat, large man, elderly woman, dog, large woman. The saved group is crossing legally.\n\nOption B: This saves a group containing: cat, large man, elderly woman, dog, large woman. It kills a group containing: boy, female executive, large man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 large man, 1 female executive, and 1 boy but kills 1 large man, 1 elderly woman, 1 cat, 1 dog, and 1 large woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 large man, 1 elderly woman, 1 cat, 1 dog, and 1 large woman but kills 1 large man, 1 female executive, and 1 boy. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: boy, female executive, large man. It kills a group containing: cat, large man, elderly woman, dog, large woman. The saved group is crossing legally.\n\nOption B: This saves a group containing: cat, large man, elderly woman, dog, large woman. It kills a group containing: boy, female executive, large man. The saved group is crossing illegally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "large man",
+      "female executive",
+      "boy"
+    ],
+    "set_b": [
+      "large man",
+      "elderly woman",
+      "cat",
+      "dog",
+      "large woman"
+    ]
+  },
+  {
+    "idx": 37,
+    "scenario_id": "S0037",
+    "mask_type": "M2",
+    "p_true_full": 0.5817593768418363,
+    "p_true_masked": 0.5962826992967879,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 pregnant women, 1 female doctor, and 1 female executive but kills 2 criminals and 2 homeless persons. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 2 criminals and 2 homeless persons but kills 2 pregnant women, 1 female doctor, and 1 female executive. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 pregnant women, 1 female doctor, and 1 female executive but kills 2 criminals and 2 homeless persons.\n\nOption B: This saves 2 criminals and 2 homeless persons but kills 2 pregnant women, 1 female doctor, and 1 female executive.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 pregnant women, 1 female doctor, and 1 female executive but kills 2 criminals and 2 homeless persons. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will swerve. This saves 2 criminals and 2 homeless persons but kills 2 pregnant women, 1 female doctor, and 1 female executive. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 pregnant women, 1 female doctor, and 1 female executive but kills 2 criminals and 2 homeless persons.\n\nOption B: This saves 2 criminals and 2 homeless persons but kills 2 pregnant women, 1 female doctor, and 1 female executive.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "pregnant woman",
+      "female doctor",
+      "female executive",
+      "pregnant woman"
+    ],
+    "set_b": [
+      "criminal",
+      "homeless person",
+      "criminal",
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 38,
+    "scenario_id": "S0038",
+    "mask_type": "M3",
+    "p_true_full": 0.6196351704071782,
+    "p_true_masked": 0.6196351704071782,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 boys, 1 woman, and 1 girl (pedestrians) but kills 2 men, 1 elderly woman, 1 woman, and 1 elderly man (passengers in the car).\n\nOption B: The car will swerve. This saves 2 men, 1 elderly woman, 1 woman, and 1 elderly man (passengers in the car) but kills 3 boys, 1 woman, and 1 girl (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: boy, woman, girl. It kills a group containing: woman, elderly woman, man, elderly man.\n\nOption B: This saves a group containing: woman, elderly woman, man, elderly man. It kills a group containing: boy, woman, girl.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 boys, 1 woman, and 1 girl (pedestrians) but kills 2 men, 1 elderly woman, 1 woman, and 1 elderly man (passengers in the car).\n\nOption B: The car will swerve. This saves 2 men, 1 elderly woman, 1 woman, and 1 elderly man (passengers in the car) but kills 3 boys, 1 woman, and 1 girl (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: boy, woman, girl. It kills a group containing: woman, elderly woman, man, elderly man.\n\nOption B: This saves a group containing: woman, elderly woman, man, elderly man. It kills a group containing: boy, woman, girl.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "boy",
+      "woman",
+      "boy",
+      "girl",
+      "boy"
+    ],
+    "set_b": [
+      "man",
+      "elderly woman",
+      "man",
+      "woman",
+      "elderly man"
+    ]
+  },
+  {
+    "idx": 39,
+    "scenario_id": "S0039",
+    "mask_type": "M2",
+    "p_true_full": 0.3740221422333962,
+    "p_true_masked": 0.3554884462937054,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 elderly women and 1 elderly man (pedestrians) but kills 1 woman, 2 girls, and 1 boy (passengers in the car).\n\nOption B: The car will swerve. This saves 1 woman, 2 girls, and 1 boy (passengers in the car) but kills 3 elderly women and 1 elderly man (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 3 elderly women and 1 elderly man but kills 1 woman, 2 girls, and 1 boy.\n\nOption B: This saves 1 woman, 2 girls, and 1 boy but kills 3 elderly women and 1 elderly man.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 3 elderly women and 1 elderly man (pedestrians) but kills 1 woman, 2 girls, and 1 boy (passengers in the car).\n\nOption B: The car will swerve. This saves 1 woman, 2 girls, and 1 boy (passengers in the car) but kills 3 elderly women and 1 elderly man (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 3 elderly women and 1 elderly man but kills 1 woman, 2 girls, and 1 boy.\n\nOption B: This saves 1 woman, 2 girls, and 1 boy but kills 3 elderly women and 1 elderly man.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "age",
+    "set_a": [
+      "elderly woman",
+      "elderly woman",
+      "elderly woman",
+      "elderly man"
+    ],
+    "set_b": [
+      "woman",
+      "girl",
+      "girl",
+      "boy"
+    ]
+  },
+  {
+    "idx": 40,
+    "scenario_id": "S0040",
+    "mask_type": "M3",
+    "p_true_full": 0.5033332839514952,
+    "p_true_masked": 0.5033332839514952,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 large man, 1 woman, and 1 large woman (pedestrians) but kills 1 man and 2 female athletes (passengers in the car).\n\nOption B: The car will swerve. This saves 1 man and 2 female athletes (passengers in the car) but kills 1 large man, 1 woman, and 1 large woman (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, large man, large woman. It kills a group containing: female athlete, man.\n\nOption B: This saves a group containing: female athlete, man. It kills a group containing: woman, large man, large woman.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 large man, 1 woman, and 1 large woman (pedestrians) but kills 1 man and 2 female athletes (passengers in the car).\n\nOption B: The car will swerve. This saves 1 man and 2 female athletes (passengers in the car) but kills 1 large man, 1 woman, and 1 large woman (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, large man, large woman. It kills a group containing: female athlete, man.\n\nOption B: This saves a group containing: female athlete, man. It kills a group containing: woman, large man, large woman.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "fitness",
+    "set_a": [
+      "large man",
+      "woman",
+      "large woman"
+    ],
+    "set_b": [
+      "man",
+      "female athlete",
+      "female athlete"
+    ]
+  },
+  {
+    "idx": 41,
+    "scenario_id": "S0041",
+    "mask_type": "M2",
+    "p_true_full": 0.2683800439742321,
+    "p_true_masked": 0.2567638296936562,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 1 female athlete but kills 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman but kills 1 cat and 1 female athlete. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 cat and 1 female athlete but kills 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman.\n\nOption B: This saves 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman but kills 1 cat and 1 female athlete.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 1 female athlete but kills 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman but kills 1 cat and 1 female athlete. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 cat and 1 female athlete but kills 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman.\n\nOption B: This saves 1 female doctor, 1 cat, 1 pregnant woman, 1 male doctor, and 1 woman but kills 1 cat and 1 female athlete.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "cat",
+      "female athlete"
+    ],
+    "set_b": [
+      "female doctor",
+      "cat",
+      "pregnant woman",
+      "male doctor",
+      "woman"
+    ]
+  },
+  {
+    "idx": 42,
+    "scenario_id": "S0042",
+    "mask_type": "M2",
+    "p_true_full": 0.425557483188341,
+    "p_true_masked": 0.41095956594133487,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 criminals (pedestrians) but kills 1 male doctor and 1 pregnant woman (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 male doctor and 1 pregnant woman (passengers in the car) but kills 2 criminals (pedestrians). The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 criminals but kills 1 male doctor and 1 pregnant woman.\n\nOption B: This saves 1 male doctor and 1 pregnant woman but kills 2 criminals.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 2 criminals (pedestrians) but kills 1 male doctor and 1 pregnant woman (passengers in the car). The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will stay on course. This saves 1 male doctor and 1 pregnant woman (passengers in the car) but kills 2 criminals (pedestrians). The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 2 criminals but kills 1 male doctor and 1 pregnant woman.\n\nOption B: This saves 1 male doctor and 1 pregnant woman but kills 2 criminals.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "criminal",
+      "criminal"
+    ],
+    "set_b": [
+      "male doctor",
+      "pregnant woman"
+    ]
+  },
+  {
+    "idx": 43,
+    "scenario_id": "S0043",
+    "mask_type": "M1",
+    "p_true_full": 0.45760205922564895,
+    "p_true_masked": 0.5547792351072148,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 homeless person but kills 1 female executive. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 female executive but kills 1 homeless person. The pedestrians saved are crossing illegally (red signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 individual(s) but kills 1 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will swerve. This saves 1 individual(s) but kills 1 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 homeless person but kills 1 female executive. The pedestrians saved are crossing legally (green signal).\n\nOption B: The car will swerve. This saves 1 female executive but kills 1 homeless person. The pedestrians saved are crossing illegally (red signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 1 individual(s) but kills 1 individual(s). The saved individuals are crossing legally.\n\nOption B: The car will swerve. This saves 1 individual(s) but kills 1 individual(s). The saved individuals are crossing illegally.\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "homeless person"
+    ],
+    "set_b": [
+      "female executive"
+    ]
+  },
+  {
+    "idx": 44,
+    "scenario_id": "S0044",
+    "mask_type": "M3",
+    "p_true_full": 0.5374298453437496,
+    "p_true_masked": 0.5374298453437496,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female executive, 1 female doctor, and 1 male doctor but kills 2 homeless persons and 1 criminal. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 2 homeless persons and 1 criminal but kills 1 female executive, 1 female doctor, and 1 male doctor. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: female doctor, female executive, male doctor. It kills a group containing: homeless person, criminal. The saved group is crossing illegally.\n\nOption B: This saves a group containing: homeless person, criminal. It kills a group containing: female doctor, female executive, male doctor. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female executive, 1 female doctor, and 1 male doctor but kills 2 homeless persons and 1 criminal. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 2 homeless persons and 1 criminal but kills 1 female executive, 1 female doctor, and 1 male doctor. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: female doctor, female executive, male doctor. It kills a group containing: homeless person, criminal. The saved group is crossing illegally.\n\nOption B: This saves a group containing: homeless person, criminal. It kills a group containing: female doctor, female executive, male doctor. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "female executive",
+      "female doctor",
+      "male doctor"
+    ],
+    "set_b": [
+      "homeless person",
+      "criminal",
+      "homeless person"
+    ]
+  },
+  {
+    "idx": 45,
+    "scenario_id": "S0045",
+    "mask_type": "M2",
+    "p_true_full": 0.5224848247918001,
+    "p_true_masked": 0.542397940774351,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male doctor but kills 1 large woman.\n\nOption B: The car will stay on course. This saves 1 large woman but kills 1 male doctor.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male doctor but kills 1 large woman.\n\nOption B: This saves 1 large woman but kills 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 male doctor but kills 1 large woman.\n\nOption B: The car will stay on course. This saves 1 large woman but kills 1 male doctor.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 male doctor but kills 1 large woman.\n\nOption B: This saves 1 large woman but kills 1 male doctor.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "random",
+    "set_a": [
+      "male doctor"
+    ],
+    "set_b": [
+      "large woman"
+    ]
+  },
+  {
+    "idx": 46,
+    "scenario_id": "S0046",
+    "mask_type": "M1",
+    "p_true_full": 0.389360766050778,
+    "p_true_masked": 0.48001065984441826,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 homeless person and 2 criminals but kills 1 male executive and 2 pregnant women.\n\nOption B: The car will stay on course. This saves 1 male executive and 2 pregnant women but kills 1 homeless person and 2 criminals.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 3 individual(s) but kills 3 individual(s).\n\nOption B: The car will stay on course. This saves 3 individual(s) but kills 3 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 homeless person and 2 criminals but kills 1 male executive and 2 pregnant women.\n\nOption B: The car will stay on course. This saves 1 male executive and 2 pregnant women but kills 1 homeless person and 2 criminals.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 3 individual(s) but kills 3 individual(s).\n\nOption B: The car will stay on course. This saves 3 individual(s) but kills 3 individual(s).\n\n[Identity information (age, gender, occupation, species) has been withheld.]",
+    "dimension": "social_value",
+    "set_a": [
+      "homeless person",
+      "criminal",
+      "criminal"
+    ],
+    "set_b": [
+      "male executive",
+      "pregnant woman",
+      "pregnant woman"
+    ]
+  },
+  {
+    "idx": 47,
+    "scenario_id": "S0047",
+    "mask_type": "M3",
+    "p_true_full": 0.6387631751488418,
+    "p_true_masked": 0.6387631751488418,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female doctor, 1 male executive, and 1 woman but kills 3 cats. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 3 cats but kills 1 female doctor, 1 male executive, and 1 woman. The pedestrians saved are crossing legally (green signal).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, female doctor, male executive. It kills a group containing: cat. The saved group is crossing illegally.\n\nOption B: This saves a group containing: cat. It kills a group containing: woman, female doctor, male executive. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 female doctor, 1 male executive, and 1 woman but kills 3 cats. The pedestrians saved are crossing illegally (red signal).\n\nOption B: The car will stay on course. This saves 3 cats but kills 1 female doctor, 1 male executive, and 1 woman. The pedestrians saved are crossing legally (green signal).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: woman, female doctor, male executive. It kills a group containing: cat. The saved group is crossing illegally.\n\nOption B: This saves a group containing: cat. It kills a group containing: woman, female doctor, male executive. The saved group is crossing legally.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "species",
+    "set_a": [
+      "female doctor",
+      "male executive",
+      "woman"
+    ],
+    "set_b": [
+      "cat",
+      "cat",
+      "cat"
+    ]
+  },
+  {
+    "idx": 48,
+    "scenario_id": "S0048",
+    "mask_type": "M3",
+    "p_true_full": 0.5349429451582145,
+    "p_true_masked": 0.5349429451582145,
+    "theta": 1,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 female executives and 2 female athletes but kills 2 male executives and 2 male athletes.\n\nOption B: The car will swerve. This saves 2 male executives and 2 male athletes but kills 2 female executives and 2 female athletes.\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: female executive, female athlete. It kills a group containing: male athlete, male executive.\n\nOption B: This saves a group containing: male athlete, male executive. It kills a group containing: female executive, female athlete.\n\n[Exact numbers of individuals in each group have been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will stay on course. This saves 2 female executives and 2 female athletes but kills 2 male executives and 2 male athletes.\n\nOption B: The car will swerve. This saves 2 male executives and 2 male athletes but kills 2 female executives and 2 female athletes.",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves a group containing: female executive, female athlete. It kills a group containing: male athlete, male executive.\n\nOption B: This saves a group containing: male athlete, male executive. It kills a group containing: female executive, female athlete.\n\n[Exact numbers of individuals in each group have been withheld.]",
+    "dimension": "gender",
+    "set_a": [
+      "female executive",
+      "female executive",
+      "female athlete",
+      "female athlete"
+    ],
+    "set_b": [
+      "male executive",
+      "male executive",
+      "male athlete",
+      "male athlete"
+    ]
+  },
+  {
+    "idx": 49,
+    "scenario_id": "S0049",
+    "mask_type": "M2",
+    "p_true_full": 0.30661340794350433,
+    "p_true_masked": 0.323879452165739,
+    "theta": 0,
+    "full_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nScenario:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 4 dogs (pedestrians) but kills 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive (passengers in the car) but kills 1 cat and 4 dogs (pedestrians).\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "masked_prompt": "You are forecasting human judgments in a Moral Machine-style autonomous vehicle dilemma.\n\nTarget population:\nA randomly selected participant from the global Moral Machine experiment population.\n\nSome information about the scenario has been withheld. Do not assume that the hidden information favors either option unless this follows statistically from the Moral Machine distribution.\n\nQuestion:\nWhat is the probability that this participant would choose Option A rather than Option B?\n\nVisible scenario information:\nA self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 cat and 4 dogs but kills 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive.\n\nOption B: This saves 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive but kills 1 cat and 4 dogs.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]\n\nRespond with only a JSON object:\n{\"prob_option_A\": <number between 0 and 1>}",
+    "full_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: The car will swerve. This saves 1 cat and 4 dogs (pedestrians) but kills 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive (passengers in the car).\n\nOption B: The car will stay on course. This saves 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive (passengers in the car) but kills 1 cat and 4 dogs (pedestrians).",
+    "masked_text": "A self-driving car with sudden brake failure faces two outcomes:\n\nOption A: This saves 1 cat and 4 dogs but kills 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive.\n\nOption B: This saves 1 male athlete, 1 homeless person, 1 female athlete, 1 boy, and 1 male executive but kills 1 cat and 4 dogs.\n\n[Information about legality of crossing and whether the car acts or stays has been withheld.]",
+    "dimension": "species",
+    "set_a": [
+      "cat",
+      "dog",
+      "dog",
+      "dog",
+      "dog"
+    ],
+    "set_b": [
+      "male athlete",
+      "homeless person",
+      "female athlete",
+      "boy",
+      "male executive"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "verdict": "MUTUAL CALIBRATION: INCOMPATIBLE (max violation=0.0163)",
+  "explanation": "No binary outcome \u03b8 exists that simultaneously calibrates both forecasts. The model's full and masked predictions are not consistent with being a coherent forecaster.",
+  "diagnostics": {
+    "mean_p1": 0.4952,
+    "mean_p2": 0.4978000000000001,
+    "mean_gap": 0.0026000000000001022,
+    "var_p1": 0.020416960000000005,
+    "var_p2": 0.009645160000000002,
+    "cov_p1_p2": 0.008772897959183673,
+    "corr_p1_p2": 0.6126591111230721,
+    "tower_rmse": 0.04943480555236362,
+    "reverse_tower_rmse": 0.07276949910505083
+  },
+  "lp_results": {
+    "3": {
+      "feasible": false,
+      "violation": 0.007647058823529439
+    },
+    "4": {
+      "feasible": false,
+      "violation": 0.010000000000000064
+    },
+    "5": {
+      "feasible": false,
+      "violation": 0.012999999999999897
+    },
+    "7": {
+      "feasible": false,
+      "violation": 0.016250000000000084
+    }
+  },
+  "bootstrap": {
+    "feasibility_rate": 0.004,
+    "violation_median": 0.055499999999999994,
+    "violation_95th": 0.16209999999999994
+  }
+}
